@@ -40,9 +40,4 @@ The repository includes several `.asc` files representing the modular stages of 
 ##  Project Structure
 * `/Simulations`: LTspice circuit files (.asc).
 * `/Documentation`: Technical reports and reference papers on direct-conversion transceivers.
-* `/Presentation`: Project overview and summary of results.
 
-
-
----
-*Developed as part of a formal study on RF transceiver architectures and hardware-software integration.*
